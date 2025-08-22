@@ -1,8 +1,5 @@
 ## Important Tips:
-### Cloning the Repo through CLI:
-```
-https://github.com/ReaveND/College-ERP.git
-```
+
 ### Project Document:
 ```
 https://docs.google.com/document/d/1h0JSdxRTWBdVbRVBjvPhtlRKa_EjC6-YSWTdBZTxlYw/edit?usp=sharing
