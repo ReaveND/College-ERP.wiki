@@ -1,5 +1,3 @@
-## Important Tips:
-
 ### Cloning the Repo through CLI:
 ```
 https://github.com/ReaveND/College-ERP.git
