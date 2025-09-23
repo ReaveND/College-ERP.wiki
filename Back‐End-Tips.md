@@ -2,3 +2,7 @@
 ```
 npm i express
 ```
+### Installing Axios:
+```
+npm i axios
+```
